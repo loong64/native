@@ -190,6 +190,7 @@ const readElfMachine = {
   Architecture.arm: 'ARM',
   Architecture.arm64: 'AArch64',
   Architecture.ia32: 'Intel 80386',
+  Architecture.loong64: 'LoongArch',
   Architecture.x64: 'Advanced Micro Devices X86-64',
   Architecture.riscv64: 'RISC-V',
 };
@@ -436,7 +437,7 @@ List<Architecture> supportedArchitecturesFor(OS targetOS) => switch (targetOS) {
     .ia32,
     .x64,
   ],
-  OS() => [.arm, .arm64, .ia32, .x64, .riscv64],
+  OS() => [.arm, .arm64, .ia32, .loong64, .x64, .riscv64],
 };
 
 List<Architecture> iOSSupportedArchitecturesFor(IOSSdk iosSdk) =>
