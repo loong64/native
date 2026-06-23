@@ -26,6 +26,9 @@ final class Architecture {
   /// The [IA-32](https://en.wikipedia.org/wiki/IA-32) architecture.
   static const Architecture ia32 = Architecture._('ia32');
 
+  /// The [LoongArch64](https://en.wikipedia.org/wiki/LoongArch) 64 bit architecture.
+  static const Architecture loong64 = Architecture._('loong64');
+
   /// The [RISC-V](https://en.wikipedia.org/wiki/RISC-V) 32 bit architecture.
   static const Architecture riscv32 = Architecture._('riscv32');
 
@@ -40,6 +43,7 @@ final class Architecture {
     arm,
     arm64,
     ia32,
+    loong64,
     riscv32,
     riscv64,
     x64,
@@ -52,6 +56,7 @@ final class Architecture {
     Abi.androidX64: Architecture.x64,
     Abi.androidRiscv64: Architecture.riscv64,
     Abi.fuchsiaArm64: Architecture.arm64,
+    Abi.fuchsiaLoong64: Architecture.loong64,
     Abi.fuchsiaRiscv64: Architecture.riscv64,
     Abi.fuchsiaX64: Architecture.x64,
     Abi.iosArm: Architecture.arm,
@@ -60,6 +65,7 @@ final class Architecture {
     Abi.linuxArm: Architecture.arm,
     Abi.linuxArm64: Architecture.arm64,
     Abi.linuxIA32: Architecture.ia32,
+    Abi.linuxLoong64: Architecture.loong64,
     Abi.linuxRiscv32: Architecture.riscv32,
     Abi.linuxRiscv64: Architecture.riscv64,
     Abi.linuxX64: Architecture.x64,
