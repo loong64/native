@@ -19,6 +19,7 @@ const supportedTargets = [
   (OS.linux, Architecture.arm, null),
   (OS.linux, Architecture.arm64, null),
   (OS.linux, Architecture.ia32, null),
+  (OS.linux, Architecture.loong64, null),
   (OS.linux, Architecture.riscv64, null),
   (OS.linux, Architecture.x64, null),
   (OS.macOS, Architecture.arm64, null),

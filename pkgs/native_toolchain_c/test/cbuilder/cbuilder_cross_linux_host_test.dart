@@ -43,6 +43,11 @@ void main() {
     ),
     (
       linkMode: StaticLinking(),
+      target: Architecture.loong64,
+      optimizationLevel: OptimizationLevel.o1,
+    ),
+    (
+      linkMode: StaticLinking(),
       target: Architecture.x64,
       optimizationLevel: OptimizationLevel.o3,
     ),

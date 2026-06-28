@@ -45,6 +45,7 @@ void main() async {
     (OS.linux, Architecture.arm): 'elf32-littlearm',
     (OS.linux, Architecture.arm64): 'elf64-littleaarch64',
     (OS.linux, Architecture.ia32): 'elf32-i386',
+    (OS.linux, Architecture.loong64): 'elf64-loongarch',
     (OS.linux, Architecture.x64): 'elf64-x86-64',
 
     (OS.linux, Architecture.riscv32): 'elf32-riscv32',
@@ -176,6 +177,7 @@ void main() async {
                 .arm => '--target=arm-linux-gnueabihf',
                 .arm64 => '--target=aarch64-linux-gnu',
                 .ia32 => '--target=i686-linux-gnu',
+                .loong64 => '--target=loongarch64-linux-gnu',
                 .x64 => '--target=x86_64-linux-gnu',
                 .riscv32 => '--target=riscv32-linux-gnu',
                 .riscv64 => '--target=riscv64-linux-gnu',
