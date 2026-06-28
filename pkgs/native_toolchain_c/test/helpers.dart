@@ -190,6 +190,7 @@ const readElfMachine = {
   Architecture.arm: 'ARM',
   Architecture.arm64: 'AArch64',
   Architecture.ia32: 'Intel 80386',
+  Architecture.loong64: 'LoongArch',
   Architecture.x64: 'Advanced Micro Devices X86-64',
   Architecture.riscv64: 'RISC-V',
 };
@@ -404,6 +405,7 @@ const objdumpFileFormatLinux = {
   Architecture.arm: 'elf32-littlearm',
   Architecture.arm64: 'elf64-littleaarch64',
   Architecture.ia32: 'elf32-i386',
+  Architecture.loong64: 'elf64-loongarch',
   Architecture.x64: 'elf64-x86-64',
   Architecture.riscv32: 'elf32-riscv32',
   Architecture.riscv64: 'elf64-riscv64',
@@ -440,6 +442,7 @@ Future<void> expectMachineArchitecture(
       (OS.linux, Architecture.arm) => 'arm-linux-gnueabihf',
       (OS.linux, Architecture.arm64) => 'aarch64-linux-gnu',
       (OS.linux, Architecture.ia32) => 'i686-linux-gnu',
+      (OS.linux, Architecture.loong64) => 'loongarch64-linux-gnu',
       (OS.linux, Architecture.x64) => 'x86_64-linux-gnu',
       (OS.linux, Architecture.riscv32) => 'riscv32-linux-gnu',
       (OS.linux, Architecture.riscv64) => 'riscv64-linux-gnu',
@@ -492,7 +495,7 @@ List<Architecture> supportedArchitecturesFor(OS targetOS) => switch (targetOS) {
     .ia32,
     .x64,
   ],
-  OS() => [.arm, .arm64, .ia32, .x64, .riscv64],
+  OS() => [.arm, .arm64, .ia32, .loong64, .x64, .riscv64],
 };
 
 List<Architecture> iOSSupportedArchitecturesFor(IOSSdk iosSdk) =>
