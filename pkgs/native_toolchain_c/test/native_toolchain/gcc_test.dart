@@ -60,6 +60,12 @@ void main() {
     i686LinuxGnuLd,
   ]);
 
+  testToolSet('loongarch64LinuxGnuGcc', [
+    loongarch64LinuxGnuGcc,
+    loongarch64LinuxGnuGccAr,
+    loongarch64LinuxGnuLd,
+  ]);
+
   testToolSet('x86_64LinuxGnuGcc', [
     x86_64LinuxGnuGcc,
     x86_64LinuxGnuGccAr,

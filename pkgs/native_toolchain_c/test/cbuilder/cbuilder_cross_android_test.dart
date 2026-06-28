@@ -16,6 +16,7 @@ void main() {
     Architecture.arm,
     Architecture.arm64,
     Architecture.ia32,
+    Architecture.loong64,
     Architecture.x64,
     Architecture.riscv64,
   ];

@@ -182,6 +182,7 @@ const readElfMachine = {
   Architecture.arm: 'ARM',
   Architecture.arm64: 'AArch64',
   Architecture.ia32: 'Intel 80386',
+  Architecture.loong64: 'LoongArch',
   Architecture.x64: 'Advanced Micro Devices X86-64',
   Architecture.riscv64: 'RISC-V',
 };
@@ -299,6 +300,7 @@ const objdumpFileFormatAndroid = {
   Architecture.arm: 'elf32-littlearm',
   Architecture.arm64: 'elf64-littleaarch64',
   Architecture.ia32: 'elf32-i386',
+  Architecture.loong64: 'elf64-loongarch',
   Architecture.x64: 'elf64-x86-64',
   Architecture.riscv64: 'elf64-littleriscv',
 };
@@ -378,6 +380,7 @@ List<Architecture> supportedArchitecturesFor(OS targetOS) => switch (targetOS) {
     Architecture.arm,
     Architecture.arm64,
     Architecture.ia32,
+    Architecture.loong64,
     Architecture.x64,
     Architecture.riscv64,
   ],

@@ -52,6 +52,15 @@ final armLinuxGnueabihfGccAr = _gnuArchiver('arm-linux-gnueabihf');
 /// [gnuLinker] with [Tool.defaultResolver] for [Architecture.arm].
 final armLinuxGnueabihfLd = _gnuLinker('arm-linux-gnueabihf');
 
+/// [gcc] with [Tool.defaultResolver] for [Architecture.loong64].
+final loongarch64LinuxGnuGcc = _gcc('loongarch64-linux-gnu');
+
+/// [gnuArchiver] with [Tool.defaultResolver] for [Architecture.loong64].
+final loongarch64LinuxGnuGccAr = _gnuArchiver('loongarch64-linux-gnu');
+
+/// [gnuLinker] with [Tool.defaultResolver] for [Architecture.loong64].
+final loongarch64LinuxGnuLd = _gnuLinker('loongarch64-linux-gnu');
+
 /// [gcc] with [Tool.defaultResolver] for [Architecture.arm64].
 final aarch64LinuxGnuGcc = _gcc('aarch64-linux-gnu');
 

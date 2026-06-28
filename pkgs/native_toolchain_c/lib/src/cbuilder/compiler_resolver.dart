@@ -75,6 +75,8 @@ class CompilerResolver {
         yield aarch64LinuxGnuGcc;
       case (OS.linux, _, Architecture.ia32):
         yield i686LinuxGnuGcc;
+      case (OS.linux, _, Architecture.loong64):
+        yield loongarch64LinuxGnuGcc;
       case (OS.linux, _, Architecture.x64):
         yield x86_64LinuxGnuGcc;
       case (OS.linux, _, Architecture.riscv64):
@@ -155,6 +157,8 @@ class CompilerResolver {
           return aarch64LinuxGnuGccAr;
         case Architecture.ia32:
           return i686LinuxGnuGccAr;
+        case Architecture.loong64:
+          return loongarch64LinuxGnuGccAr;
         case Architecture.x64:
           return x86_64LinuxGnuGccAr;
         case Architecture.riscv64:
